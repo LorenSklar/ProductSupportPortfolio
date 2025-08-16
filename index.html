@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loren Sklar | Portfolio</title>
+  <style>
+    /* === Base & Dark Mode with Unique Palette === */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #101018;       /* deep charcoal */
+      color: #d0d0e0;            /* soft lavender */
+    }
+
+    a { color: #3dd1b6; text-decoration: none; transition: 0.2s; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      background: #121221;       /* slightly lighter charcoal */
+      color: #d0d0e0;
+      padding: 2rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 1rem;
+      border: 2px solid #3dd1b6; /* teal accent */
+    }
+
+    header h1 { margin-top: 0.5rem; font-size: 2rem; color: #c0c0f0; }
+    header p { margin: 0.5rem 0 0; color: #a0a0c0; font-size: 1rem; }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .tile {
+      background: #1a1a2a;       /* dark navy */
+      padding: 2rem;
+      border-radius: 1rem;
+      width: 280px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-align: center;
+    }
+
+    .tile:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.8);
+    }
+
+    .tile h2 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      color: #c0c0f0;           /* lavender accent */
+    }
+
+    .tile p {
+      font-size: 0.95rem;
+      color: #b0b0c0;           /* muted lavender */
+      margin: 1rem 0;
+    }
+
+    .tile a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.4rem 1rem;
+      background: #3dd1b6;       /* teal button */
+      border-radius: 0.4rem;
+      color: #101018;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .tile a:hover {
+      background: #34b39f;       /* slightly darker teal */
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: #8888aa;
+      font-size: 0.85rem;
+      background: #121221;
+      border-top: 1px solid #2a2a3a;
+    }
+
+    /* === Responsive === */
+    @media (max-width: 900px) {
+      main { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="headshot.jpg" alt="Loren Sklar">
+    <h1>Loren Sklar | Product Support Engineer Portfolio</h1>
+    <p>High-velocity problem solver. Python & GraphQL specialist. AI & end-to-end systems experience.</p>
+  </header>
+
+  <main>
+    <div class="tile">
+      <h2>GraphQL Learning Tool</h2>
+      <p>Interactive API sandbox with student-facing curriculum. Modular backend, GraphQL endpoints, AI-assisted learning tools.</p>
+      <a href="https://github.com/dummy/graphql-learning-tool" target="_blank">GitHub Repo</a>
+      <a href="#" target="_blank">Live Demo</a>
+    </div>
+
+    <div class="tile">
+      <h2>AI Support Channel (Cambio Labs)</h2>
+      <p>24-hour AI-powered support chatbot reducing Tier 3 escalations by 45%. Integrated Slack, Zapier, Python, and RAG models.</p>
+      <a href="https://github.com/dummy/ai-support-channel" target="_blank">GitHub Repo</a>
+      <a href="#" target="_blank">Live Demo</a>
+    </div>
+
+    <div class="tile">
+      <h2>STOP2END Spam Filter Tool</h2>
+      <p>Custom spam filtering system blocking 1.4M emails. Increased engagement by 49% via rapid iteration and stakeholder-driven design.</p>
+      <a href="https://github.com/dummy/stop2end-spam-filter" target="_blank">GitHub Repo</a>
+      <a href="#" target="_blank">Live Demo</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Loren Sklar | <a href="mailto:your-email@example.com">Contact</a>
+  </footer>
+
+</body>
+</html>
